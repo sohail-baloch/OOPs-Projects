@@ -1,0 +1,13 @@
+
+---------------------------
+      MOBILE INVOICE       
+---------------------------
+Customer : Sohail
+Phone    : 03248394
+CNIC     : 23498324732
+Mobile   : Oppo (a1)
+IMEI     : 123
+Cost Price: Rs. 10000
+Sold Price: Rs. 15000
+Earned Profit: Rs. 5000
+---------------------------

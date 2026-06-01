@@ -1,0 +1,12 @@
+
+===== REPORT SNAPSHOT =====
+Mobiles Profit : Rs. 3000 (1 items)
+Shop Expenses  : Rs. 0
+Net Takeaway   : Rs. 3000
+===========================
+
+===== REPORT SNAPSHOT =====
+Mobiles Profit : Rs. 8000 (2 items)
+Shop Expenses  : Rs. 26500
+Net Takeaway   : Rs. -18500
+===========================

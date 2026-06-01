@@ -1,0 +1,5 @@
+totalSales=8000
+salesCount=2
+rent=12000
+electricity=10000
+otherExp=4500
